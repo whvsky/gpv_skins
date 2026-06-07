@@ -1,0 +1,133 @@
+/* WhiskyDevelopment Red Camo Gamepad Viewer CSS */
+
+/* Main controller body */
+.controller {
+    background:
+        radial-gradient(circle at 15% 20%, rgba(255, 60, 60, 0.9) 0 8%, transparent 9%),
+        radial-gradient(circle at 35% 35%, rgba(90, 90, 90, 0.9) 0 10%, transparent 11%),
+        radial-gradient(circle at 60% 25%, rgba(35, 35, 35, 0.95) 0 9%, transparent 10%),
+        radial-gradient(circle at 80% 40%, rgba(150, 20, 25, 0.9) 0 12%, transparent 13%),
+        radial-gradient(circle at 25% 70%, rgba(70, 70, 70, 0.9) 0 14%, transparent 15%),
+        radial-gradient(circle at 70% 75%, rgba(255, 45, 50, 0.9) 0 13%, transparent 14%),
+        linear-gradient(135deg, #650b12, #ff1f2d 45%, #2a2a2a);
+    border-radius: 35px;
+    filter: drop-shadow(0 0 18px rgba(255, 0, 0, 0.45));
+}
+
+/* Add darker outline/shadow */
+.controller:before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    box-shadow:
+        inset 0 0 18px rgba(0, 0, 0, 0.65),
+        inset 0 0 40px rgba(255, 0, 0, 0.18),
+        0 0 22px rgba(255, 0, 0, 0.4);
+    pointer-events: none;
+}
+
+/* Sticks */
+.stick,
+.stick.left,
+.stick.right {
+    background: radial-gradient(circle, #ff4a55 0%, #8b0d15 55%, #1c1c1c 100%) !important;
+    border: 2px solid #320006;
+    box-shadow:
+        inset 0 0 8px rgba(255, 255, 255, 0.18),
+        0 0 12px rgba(255, 0, 0, 0.5);
+}
+
+/* Stick movement dot */
+.stick.pressed,
+.stick.active {
+    box-shadow:
+        inset 0 0 10px rgba(0, 0, 0, 0.7),
+        0 0 20px rgba(255, 40, 40, 0.9);
+}
+
+/* D-pad */
+.face,
+.dpad,
+.dpad .face {
+    background: linear-gradient(145deg, #7b0d13, #e02a35) !important;
+    border: 1px solid #2b0004;
+    box-shadow:
+        inset 0 0 8px rgba(0, 0, 0, 0.55),
+        0 0 8px rgba(255, 0, 0, 0.35);
+}
+
+.face.pressed,
+.dpad .pressed {
+    background: #ff3a45 !important;
+    box-shadow:
+        0 0 15px rgba(255, 45, 55, 0.9),
+        inset 0 0 10px rgba(0, 0, 0, 0.7);
+}
+
+/* ABXY buttons */
+.button,
+.abxy .button {
+    background: radial-gradient(circle, #ff3d49 0%, #9c1018 58%, #161616 100%) !important;
+    color: #140003 !important;
+    font-weight: 900;
+    text-shadow: 0 0 4px rgba(255, 255, 255, 0.25);
+    border: 2px solid #310006;
+    box-shadow:
+        inset 0 0 8px rgba(255, 255, 255, 0.12),
+        0 0 10px rgba(255, 0, 0, 0.4);
+}
+
+.button.pressed,
+.abxy .button.pressed {
+    background: #ff1f2d !important;
+    color: white !important;
+    box-shadow:
+        0 0 18px rgba(255, 0, 0, 1),
+        inset 0 0 10px rgba(0, 0, 0, 0.6);
+    transform: scale(0.94);
+}
+
+/* Menu / View / Xbox middle buttons */
+.meta,
+.start,
+.back,
+.home {
+    background: linear-gradient(145deg, #202020, #8f1018) !important;
+    border: 1px solid #510008;
+    box-shadow: 0 0 8px rgba(255, 0, 0, 0.45);
+}
+
+.meta.pressed,
+.start.pressed,
+.back.pressed,
+.home.pressed {
+    background: #ff2733 !important;
+    box-shadow: 0 0 16px rgba(255, 0, 0, 1);
+}
+
+/* Triggers and bumpers */
+.trigger,
+.bumper {
+    background: linear-gradient(180deg, #1f1f1f, #8a1018, #ff2b37) !important;
+    border: 1px solid #270004;
+    box-shadow:
+        inset 0 0 8px rgba(0, 0, 0, 0.55),
+        0 0 10px rgba(255, 0, 0, 0.35);
+}
+
+.trigger.pressed,
+.bumper.pressed {
+    background: #ff2631 !important;
+    box-shadow: 0 0 18px rgba(255, 0, 0, 0.95);
+}
+
+/* Optional: hide default background if gamepad viewer adds one */
+body {
+    background: transparent !important;
+}
+
+/* Smooth animations */
+* {
+    transition: all 0.08s ease-in-out;
+}
